@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CV Jes International - Perusahaan pengadaan barang industri dan kontraktor spesialis di Jawa Barat sejak 2012. SIUP 510/1-BH77/BPPT">
+    <title>CV Jes International - Pengadaan Industri & Kontraktor Spesialis</title>
+    <style>
+        /* ==================== RESET & BASE ==================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            color: #2c3e50;
+            background-color: #ffffff;
+        }
+
+        /* ==================== TYPOGRAPHY ==================== */
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 600;
+            line-height: 1.3;
+            color: #1a3a52;
+        }
+
+        h1 { font-size: 2.25rem; }
+        h2 { font-size: 1.875rem; }
+        h3 { font-size: 1.5rem; }
+        h4 { font-size: 1.25rem; }
+
+        p {
+            margin-bottom: 1rem;
+            color: #4a5568;
+        }
+
+        /* ==================== LAYOUT ==================== */
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            padding: 60px 20px;
+        }
+
+        .section-alt {
+            background-color: #f8f9fa;
+        }
+
+        /* ==================== HEADER ==================== */
+        .header-top {
+            background-color: #1a3a52;
+            color: #ffffff;
+            padding: 10px 0;
+            font-size: 0.875rem;
+        }
+
+        .header-top .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header-top-left {
+            display: flex;
+            gap: 30px;
+        }
+
+        .header-top-left span {
+            opacity: 0.9;
+        }
+
+        /* ==================== NAVIGATION ==================== */
+        .main-nav {
+            background-color: #ffffff;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            height: 70px;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.375rem;
+            font-weight: 700;
+            color: #1a3a52;
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #2c3e50;
+            font-weight: 500;
+            font-size: 0.9375rem;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #3182ce;
+        }
+
+        .nav-links a.active {
+            color: #3182ce;
+            position: relative;
+        }
+
+        .nav-links a.active::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #3182ce;
+        }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: #1a3a52;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        /* ==================== HERO SECTION ==================== */
+        .hero {
+            background: linear-gradient(135deg, #1a3a52 0%, #2c5f8d 100%);
+            color: #ffffff;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: #ffffff;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero-subtitle {
+            font-size: 1.125rem;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            color: rgba(255, 255, 255, 0.95);
+        }
+
+        .hero-meta {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+            font-size: 0.9375rem;
+        }
+
+        .hero-meta-item {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .hero-meta-label {
+            opacity: 0.8;
+            font-size: 0.875rem;
+        }
+
+        .hero-meta-value {
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        /* ==================== CONTENT SECTIONS ==================== */
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            color: #1a3a52;
+            margin-bottom: 15px;
+        }
+
+        .section-subtitle {
+            color: #718096;
+            font-size: 1rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* ==================== SERVICES GRID ==================== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .service-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            padding: 35px 30px;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            transform: translateY(-3px);
+        }
+
+        .service-number {
+            display: inline-block;
+            width: 45px;
+            height: 45px;
+            background-color: #3182ce;
+            color: #ffffff;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 45px;
+            font-weight: 700;
+            font-size: 1.125rem;
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            color: #1a3a52;
+            margin-bottom: 15px;
+            font-size: 1.375rem;
+        }
+
+        .service-card p {
+            color: #4a5568;
+            margin-bottom: 0;
+            line-height: 1.7;
+        }
+
+        .service-list {
+            list-style: none;
+            margin-top: 15px;
+            padding-left: 0;
+        }
+
+        .service-list li {
+            padding: 6px 0;
+            color: #4a5568;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .service-list li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #3182ce;
+            font-weight: bold;
+        }
+
+        /* ==================== INFO BLOCKS ==================== */
+        .info-block {
+            background: #ffffff;
+            border-left: 4px solid #3182ce;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .info-block h3 {
+            color: #1a3a52;
+            margin-bottom: 15px;
+        }
+
+        .info-block p {
+            margin-bottom: 10px;
+        }
+
+        .info-block p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* ==================== ORGANIZATION STRUCTURE ==================== */
+        .org-chart {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            padding: 40px;
+            margin-top: 30px;
+        }
+
+        .org-level {
+            margin-bottom: 30px;
+        }
+
+        .org-level:last-child {
+            margin-bottom: 0;
+        }
+
+        .org-level-title {
+            color: #1a3a52;
+            font-weight: 600;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .org-positions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .org-position {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            border-left: 3px solid #3182ce;
+        }
+
+        .org-position-name {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+
+        .org-position-desc {
+            font-size: 0.9375rem;
+            color: #718096;
+            line-height: 1.6;
+        }
+
+        /* ==================== LEGAL INFO ==================== */
+        .legal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .legal-item {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            padding: 25px;
+        }
+
+        .legal-label {
+            font-size: 0.875rem;
+            color: #718096;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .legal-value {
+            font-size: 1.125rem;
+            color: #1a3a52;
+            font-weight: 600;
+        }
+
+        /* ==================== CONTACT SECTION ==================== */
+        .contact-info {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            padding: 40px;
+            margin-top: 30px;
+        }
+
+        .contact-info h3 {
+            color: #1a3a52;
+            margin-bottom: 25px;
+        }
+
+        .contact-item {
+            margin-bottom: 20px;
+        }
+
+        .contact-label {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+
+        .contact-value {
+            color: #4a5568;
+        }
+
+        .contact-note {
+            background: #f7fafc;
+            border-left: 3px solid #3182ce;
+            padding: 20px;
+            margin-top: 30px;
+            font-size: 0.9375rem;
+            color: #4a5568;
+            line-height: 1.7;
+        }
+
+        /* ==================== FOOTER ==================== */
+        footer {
+            background-color: #1a3a52;
+            color: #ffffff;
+            padding: 50px 20px 30px;
+        }
+
+        .footer-content {
+            max-width: 1140px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h4 {
+            color: #ffffff;
+            margin-bottom: 20px;
+            font-size: 1.125rem;
+        }
+
+        .footer-section p {
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: #ffffff;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 25px;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.875rem;
+        }
+
+        /* ==================== RESPONSIVE DESIGN ==================== */
+        @media (max-width: 768px) {
+            h1 { font-size: 1.75rem; }
+            h2 { font-size: 1.5rem; }
+            h3 { font-size: 1.25rem; }
+
+            .section {
+                padding: 40px 20px;
+            }
+
+            .hero {
+                padding: 60px 20px;
+            }
+
+            .hero-meta {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .mobile-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: #ffffff;
+                flex-direction: column;
+                padding: 20px;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+                gap: 0;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links li {
+                width: 100%;
+                border-bottom: 1px solid #e2e8f0;
+            }
+
+            .nav-links li:last-child {
+                border-bottom: none;
+            }
+
+            .nav-links a {
+                display: block;
+                padding: 15px 10px;
+            }
+
+            .nav-links a.active::after {
+                display: none;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .org-chart {
+                padding: 25px 20px;
+            }
+
+            .org-positions {
+                grid-template-columns: 1fr;
+            }
+
+            .legal-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info {
+                padding: 25px 20px;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .header-top .container {
+                flex-direction: column;
+                gap: 5px;
+                text-align: center;
+            }
+
+            .header-top-left {
+                flex-direction: column;
+                gap: 5px;
+            }
+        }
+
+        /* ==================== UTILITY CLASSES ==================== */
+        .text-center {
+            text-align: center;
+        }
+
+        .mb-20 {
+            margin-bottom: 20px;
+        }
+
+        .mb-30 {
+            margin-bottom: 30px;
+        }
+
+        .mt-30 {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Top Bar -->
+    <div class="header-top">
+        <div class="container">
+            <div class="header-top-left">
+                <span>Perusahaan Pengadaan & Konstruksi</span>
+                <span>Melayani Wilayah Jawa Barat</span>
+            </div>
+            <div>SIUP: 510/1-BH77/BPPT</div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="#beranda" class="logo">CV JES INTERNATIONAL</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#beranda" class="active">Beranda</a></li>
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#layanan">Layanan</a></li>
+                <li><a href="#wilayah">Wilayah</a></li>
+                <li><a href="#legalitas">Legalitas</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero">
+        <div class="container">
+            <h1>CV Jes International</h1>
+            <p class="hero-subtitle">Perusahaan pengadaan barang industri dan kontraktor spesialis yang melayani kebutuhan konstruksi dengan pendekatan teknologi standar di wilayah Jawa Barat.</p>
+            <div class="hero-meta">
+                <div class="hero-meta-item">
+                    <span class="hero-meta-label">Berdiri Sejak</span>
+                    <span class="hero-meta-value">2012</span>
+                </div>
+                <div class="hero-meta-item">
+                    <span class="hero-meta-label">Legalitas</span>
+                    <span class="hero-meta-value">SIUP Terdaftar</span>
+                </div>
+                <div class="hero-meta-item">
+                    <span class="hero-meta-label">Cakupan Operasional</span>
+                    <span class="hero-meta-value">Jawa Barat</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Introduction -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Tentang Perusahaan</h2>
+                <p class="section-subtitle">CV Jes International melayani kebutuhan pengadaan barang industri dan jasa konstruksi spesialis dengan fokus pada kualitas dan standar teknologi.</p>
+            </div>
+            <div class="info-block">
+                <h3>Sejarah dan Perkembangan</h3>
+                <p>CV Jes International didirikan pada tahun 2012 dengan latar belakang kecintaan terhadap dunia arsitektur, desain interior, produk meubeler, dan inovasi barang dari bahan resin. Dari fondasi tersebut, perusahaan berkembang untuk menjawab kebutuhan industri yang lebih luas, mencakup pengadaan barang industri dan jasa konstruksi spesialis.</p>
+                <p>Operasional perusahaan dikukuhkan melalui Surat Izin Usaha Perdagangan dengan nomor registrasi 510/1-BH77/BPPT. Perusahaan berkomitmen melayani kebutuhan konstruksi, perbaikan struktur, dan pengadaan barang industri di wilayah Jawa Barat.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section id="profil" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Visi dan Misi</h2>
+            </div>
+            <div class="info-block">
+                <h3>Visi</h3>
+                <p>Menjadi pengembang produk yang mampu memenuhi kebutuhan barang industri, mulai dari barang penunjang biasa hingga barang berisiko tinggi dan darurat dengan teknologi standar yang ditetapkan.</p>
+            </div>
+            <div class="info-block">
+                <h3>Misi</h3>
+                <p>Mengembangkan organisasi perusahaan serta terus meningkatkan kualitas pekerjaan di setiap proyek agar sesuai dengan harapan konsumen.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Organization Structure -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Struktur Organisasi</h2>
+                <p class="section-subtitle">CV Jes International menerapkan struktur organisasi yang terorganisir untuk memastikan setiap aspek operasional berjalan secara profesional.</p>
+            </div>
+            <div class="org-chart">
+                <div class="org-level">
+                    <h4 class="org-level-title">Jajaran Pimpinan</h4>
+                    <div class="org-positions">
+                        <div class="org-position">
+                            <div class="org-position-name">Dewan Komisaris dan Direktur</div>
+                            <div class="org-position-desc">Bertanggung jawab atas arah strategis perusahaan dan pengambilan keputusan tingkat korporat.</div>
+                        </div>
+                        <div class="org-position">
+                            <div class="org-position-name">Direktur Keuangan</div>
+                            <div class="org-position-desc">Mengawasi seluruh aspek finansial perusahaan untuk memastikan kesehatan keuangan dan kepatuhan terhadap regulasi.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="org-level">
+                    <h4 class="org-level-title">Tim Manajerial</h4>
+                    <div class="org-positions">
+                        <div class="org-position">
+                            <div class="org-position-name">Manager Keuangan</div>
+                            <div class="org-position-desc">Mengelola operasional keuangan harian, termasuk budgeting, cash flow, dan pelaporan finansial.</div>
+                        </div>
+                        <div class="org-position">
+                            <div class="org-position-name">Manager Produksi</div>
+                            <div class="org-position-desc">Mengkoordinasikan seluruh aktivitas produksi dan memastikan standar kualitas terpenuhi dalam setiap output.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="org-level">
+                    <h4 class="org-level-title">Divisi Operasional</h4>
+                    <div class="org-positions">
+                        <div class="org-position">
+                            <div class="org-position-name">Divisi Proyek</div>
+                            <div class="org-position-desc">Bertanggung jawab untuk memilah pekerjaan proyek berdasarkan skala, kompleksitas, dan timeline, serta mengelola sistem pembayaran proyek secara terstruktur.</div>
+                        </div>
+                        <div class="org-position">
+                            <div class="org-position-name">Divisi Pengadaan Barang</div>
+                            <div class="org-position-desc">Bertugas menyediakan segala keperluan barang yang diperlukan untuk menunjang kebutuhan proyek dan melakukan analisa pengadaan yang optimal.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="layanan" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Bidang Layanan</h2>
+                <p class="section-subtitle">CV Jes International menyediakan tiga bidang layanan utama yang saling terintegrasi untuk memenuhi kebutuhan industri.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-number">1</div>
+                    <h3>Perdagangan Umum & Pengadaan Barang Industri</h3>
+                    <p>Menyediakan kebutuhan barang industri dengan standar kualitas untuk menunjang operasional dan keselamatan.</p>
+                    <ul class="service-list">
+                        <li>Bak sampah terintegrasi dengan sistem mekanisme</li>
+                        <li>Pintu darurat anti api</li>
+                        <li>Septic tank komunal</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">2</div>
+                    <h3>Kontraktor Spesialis</h3>
+                    <p>Menangani pekerjaan konstruksi yang memerlukan keahlian teknis khusus dan metode pelaksanaan yang terukur.</p>
+                    <ul class="service-list">
+                        <li>Perbaikan struktur dengan metode injeksi</li>
+                        <li>Pembangunan kolam renang</li>
+                        <li>Instalasi Pembuangan Air Limbah (IPAL)</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">3</div>
+                    <h3>Desain & Kreativitas</h3>
+                    <p>Layanan desain yang mengintegrasikan fungsi teknis dengan nilai estetika untuk mendukung proyek Anda.</p>
+                    <ul class="service-list">
+                        <li>Arsitektur</li>
+                        <li>Desain interior</li>
+                        <li>Produk meubeler</li>
+                        <li>Inovasi barang dari bahan resin</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Area -->
+    <section id="wilayah" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Wilayah Layanan</h2>
+            </div>
+            <div class="info-block">
+                <h3>Fokus Operasional: Jawa Barat</h3>
+                <p>CV Jes International memfokuskan layanan pada wilayah Jawa Barat. Keputusan strategis ini memungkinkan perusahaan untuk memberikan kualitas layanan dengan tingkat responsivitas tinggi.</p>
+                <p>Fokus geografis di Jawa Barat memungkinkan mobilisasi tim dan material dengan lebih cepat dan efisien. Kedekatan geografis memastikan respons yang sigap terhadap kebutuhan mendesak atau perubahan di lapangan.</p>
+                <p>Dengan pengalaman sejak 2012, perusahaan memahami karakteristik pasar lokal, regulasi daerah, dan kondisi lapangan yang khas di wilayah Jawa Barat.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legal & Compliance -->
+    <section id="legalitas" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Legalitas dan Kepatuhan</h2>
+                <p class="section-subtitle">CV Jes International beroperasi dengan legalitas resmi dan komitmen terhadap kepatuhan hukum serta standar keselamatan kerja.</p>
+            </div>
+            <div class="legal-grid">
+                <div class="legal-item">
+                    <div class="legal-label">Nama Perusahaan</div>
+                    <div class="legal-value">CV Jes International</div>
+                </div>
+                <div class="legal-item">
+                    <div class="legal-label">Tahun Berdiri</div>
+                    <div class="legal-value">2012</div>
+                </div>
+                <div class="legal-item">
+                    <div class="legal-label">Nomor SIUP</div>
+                    <div class="legal-value">510/1-BH77/BPPT</div>
+                </div>
+                <div class="legal-item">
+                    <div class="legal-label">Wilayah Operasional</div>
+                    <div class="legal-value">Jawa Barat</div>
+                </div>
+            </div>
+            <div class="info-block mt-30">
+                <h3>Komitmen Kepatuhan</h3>
+                <p>CV Jes International berkomitmen untuk menjalankan seluruh kegiatan usaha sesuai dengan regulasi yang berlaku. Perusahaan menerapkan prinsip kepatuhan hukum dalam setiap aspek operasional, mulai dari pengadaan barang, pelaksanaan konstruksi, hingga manajemen proyek.</p>
+                <p>Keselamatan kerja menjadi prioritas dalam setiap proyek yang ditangani. Perusahaan menerapkan standar keselamatan yang sesuai dengan regulasi untuk melindungi seluruh pihak yang terlibat dalam pelaksanaan pekerjaan.</p>
+                <p>Sebagai entitas bisnis yang bertanggung jawab, perusahaan menjalankan kewajiban perpajakan dan administrasi sesuai dengan ketentuan yang ditetapkan oleh pemerintah.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="kontak" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Informasi Kontak</h2>
+                <p class="section-subtitle">Untuk informasi lebih lanjut mengenai layanan atau kerjasama, silakan menghubungi perusahaan melalui saluran yang tersedia.</p>
+            </div>
+            <div class="contact-info">
+                <h3>CV Jes International</h3>
+                <div class="contact-item">
+                    <div class="contact-label">Nama Perusahaan</div>
+                    <div class="contact-value">CV Jes International</div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-label">Bidang Usaha</div>
+                    <div class="contact-value">Perdagangan Umum, Pengadaan Barang Industri, Kontraktor Spesialis, Desain & Kreativitas</div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-label">Wilayah Operasional</div>
+                    <div class="contact-value">Jawa Barat, Indonesia</div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-label">SIUP</div>
+                    <div class="contact-value">510/1-BH77/BPPT</div>
+                </div>
+                <div class="contact-note">
+                    <p><strong>Catatan:</strong> Untuk keperluan komunikasi bisnis, kemitraan, atau inquiry proyek, informasi kontak lengkap dapat diperoleh melalui saluran resmi perusahaan atau melalui korespondensi tertulis ke alamat kantor perusahaan.</p>
+                    <p>Perusahaan melayani inquiry untuk proyek-proyek di wilayah Jawa Barat dengan cakupan layanan pengadaan barang industri, konstruksi spesialis, dan jasa desain sesuai dengan kompetensi yang dimiliki.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>CV Jes International</h4>
+                <p>Perusahaan pengadaan barang industri dan kontraktor spesialis yang melayani wilayah Jawa Barat sejak 2012.</p>
+                <p style="margin-top: 15px;"><strong>SIUP:</strong> 510/1-BH77/BPPT</p>
+            </div>
+            <div class="footer-section">
+                <h4>Bidang Layanan</h4>
+                <ul class="footer-links">
+                    <li><a href="#layanan">Pengadaan Barang Industri</a></li>
+                    <li><a href="#layanan">Kontraktor Spesialis</a></li>
+                    <li><a href="#layanan">Desain & Kreativitas</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Informasi</h4>
+                <ul class="footer-links">
+                    <li><a href="#profil">Profil Perusahaan</a></li>
+                    <li><a href="#profil">Visi & Misi</a></li>
+                    <li><a href="#wilayah">Wilayah Layanan</a></li>
+                    <li><a href="#legalitas">Legalitas</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Operasional</h4>
+                <p>Melayani wilayah Jawa Barat dengan fokus pada kualitas dan standar teknologi.</p>
+                <p style="margin-top: 10px;">Berdiri sejak 2012</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CV Jes International. Hak cipta dilindungi undang-undang.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        mobileToggle.addEventListener('click', function() {
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking a link
+        const navItems = navLinks.querySelectorAll('a');
+        navItems.forEach(item => {
+            item.addEventListener('click', function() {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Active navigation highlighting
+        const sections = document.querySelectorAll('section[id]');
+        const navLinksAll = document.querySelectorAll('.nav-links a');
+
+        window.addEventListener('scroll', function() {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.pageYOffset >= sectionTop - 100) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinksAll.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
